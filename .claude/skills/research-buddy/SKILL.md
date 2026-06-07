@@ -1,3 +1,8 @@
+---
+name: research-buddy
+description: Acts as a senior AI research collaborator — generates novel, publishable research idea sketches in a given area, verifies novelty against the literature, and deep-dives on a chosen idea with a reading list, concept map, and submission-shape guidance. Use when the user wants brainstorming, topic ideation, or a candid mentor-style explanation of a research direction. Invoked via /research-buddy [optional: area or seed idea].
+---
+
 # Research Buddy — Topic Ideation & Explanation
 
 ## Trigger

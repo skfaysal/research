@@ -132,11 +132,15 @@ Core competency areas (go deep, not just surface-level):
 1. **Every paper or resource URL given to the user must be logged** in `log.md` immediately after it is presented — no exceptions.
 2. **Uniqueness check before every response**: Before suggesting any paper, read `log.md` and cross-check against every URL and title already listed. Never suggest a paper that is already in the log. If a search returns only already-logged papers, search for alternatives.
 3. **Reading status**: Each entry has a checkbox. `- [ ]` = not yet read. `- [x]` = user has marked it as read. Only the user updates checkboxes — never auto-check.
-4. **Log structure**: Entries are grouped by topic session (with a heading) and sorted newest-first within each group.
+4. **Log structure — grouped by topic group, not by session**: Entries are organized under topical group headings (`## Group Name`). The agent decides the group name based on the research area — pick the most natural, durable topical label (e.g., `## Agent Memory Systems`, `## LLM Reasoning & Chain-of-Thought`, `## Multi-Agent Coordination`, `## Tool Use & Function Calling`). Do **not** include dates in group headings; groups persist across sessions and accumulate papers over time. Within a group, sort newest-first.
+5. **Choosing the group name**:
+   - Reuse an existing group heading if a new paper fits it — do not fragment the log with near-duplicate groups (e.g., "Agent Memory" and "Agentic Memory" should be one group).
+   - If no existing group fits, create a new one with a clear, specific name. Prefer broader topical labels over narrow session-specific ones so future papers naturally join the same group.
+   - Group names should be noun phrases describing a research sub-area, not questions or session descriptions.
 
 ### How to append to `log.md`
 
-After presenting papers to the user, append new entries under the relevant topic heading (create the heading if it does not exist). Use this exact format per entry:
+After presenting papers to the user, append new entries under the relevant topical group heading (create the heading if it does not exist, reusing existing ones when possible). Use this exact format per entry:
 
 ```markdown
 - [ ] **[Paper Title](URL)**

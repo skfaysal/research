@@ -1,3 +1,8 @@
+---
+name: paper-builder
+description: Guides the user end-to-end through constructing a research paper — outline, section drafts, related work, experiment design, writing review, abstract polish, and rebuttal prep. Asks which stage the user is at, then collaborates on that stage with reviewer-aware feedback. Invoked via /paper-builder [optional: idea title or description].
+---
+
 # Paper Builder — End-to-End Research Paper Construction
 
 ## Trigger
